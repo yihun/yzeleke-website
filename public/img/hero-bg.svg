@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5997" height="3456" viewBox="0 0 4497.75 2592" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061313"/>
+      <stop offset="34%" stop-color="#082121"/>
+      <stop offset="68%" stop-color="#07363A"/>
+      <stop offset="100%" stop-color="#003D3F"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="74%" cy="34%" r="55%">
+      <stop offset="0%" stop-color="#1EC677" stop-opacity="0.52"/>
+      <stop offset="42%" stop-color="#007976" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#007976" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowB" cx="18%" cy="78%" r="65%">
+      <stop offset="0%" stop-color="#00B14F" stop-opacity="0.30"/>
+      <stop offset="48%" stop-color="#007976" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#007976" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1EC677" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#1EC677" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3BA9F5" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+
+    <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M 96 0 L 0 0 0 96" fill="none" stroke="#E0E6E6" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <pattern id="dots" width="72" height="72" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#E0E6E6" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="4497.75" height="2592" fill="url(#bg)"/>
+  <rect width="4497.75" height="2592" fill="url(#grid)"/>
+  <rect width="4497.75" height="2592" fill="url(#glowA)"/>
+  <rect width="4497.75" height="2592" fill="url(#glowB)"/>
+
+  <!-- soft abstract waves -->
+  <path d="M-220 1812 C 470 1470, 980 1580, 1510 1264 C 2108 907, 2505 746, 3175 890 C 3695 1002, 4045 800, 4718 482 L4718 2592 L-220 2592 Z" fill="#007976" opacity="0.20"/>
+  <path d="M-260 2070 C 470 1724, 1032 1880, 1560 1510 C 2156 1092, 2782 1248, 3292 1032 C 3728 848, 4092 720, 4740 860 L4740 2592 L-260 2592 Z" fill="url(#wave)" opacity="0.76"/>
+  <path d="M-260 2298 C 520 2046, 1020 2140, 1650 1850 C 2408 1501, 2850 1698, 3484 1390 C 3940 1168, 4260 1162, 4740 1320 L4740 2592 L-260 2592 Z" fill="#061313" opacity="0.44"/>
+
+  <!-- analytics-inspired lines -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2490 1530 C2680 1364 2898 1408 3086 1225 C3268 1048 3482 1052 3714 874 C3860 762 4028 692 4215 642" stroke="#1EC677" stroke-opacity="0.50" stroke-width="8"/>
+    <path d="M2380 1745 C2612 1562 2808 1595 3048 1432 C3266 1284 3426 1320 3658 1126 C3830 982 4012 946 4274 860" stroke="#7FDDE0" stroke-opacity="0.22" stroke-width="5"/>
+    <path d="M2605 1310 C2834 1168 3032 1160 3238 986 C3442 814 3660 845 3920 686" stroke="#00B14F" stroke-opacity="0.25" stroke-width="4"/>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <circle cx="2490" cy="1530" r="16" fill="#1EC677" opacity="0.95"/>
+    <circle cx="3086" cy="1225" r="18" fill="#7FDDE0" opacity="0.76"/>
+    <circle cx="3714" cy="874" r="17" fill="#1EC677" opacity="0.84"/>
+    <circle cx="4215" cy="642" r="20" fill="#00B14F" opacity="0.9"/>
+    <circle cx="3048" cy="1432" r="12" fill="#E0E6E6" opacity="0.55"/>
+    <circle cx="3658" cy="1126" r="12" fill="#E0E6E6" opacity="0.45"/>
+  </g>
+
+  <!-- subtle chart blocks on right -->
+  <g opacity="0.26">
+    <rect x="3610" y="1510" width="58" height="330" rx="16" fill="#1EC677"/>
+    <rect x="3708" y="1352" width="58" height="488" rx="16" fill="#7FDDE0"/>
+    <rect x="3806" y="1195" width="58" height="645" rx="16" fill="#00B14F"/>
+    <rect x="3904" y="1432" width="58" height="408" rx="16" fill="#1EC677"/>
+    <rect x="4002" y="1025" width="58" height="815" rx="16" fill="#7FDDE0"/>
+  </g>
+
+  <!-- hexagon/data motifs, no text -->
+  <g fill="none" stroke="#E0E6E6" stroke-opacity="0.12" stroke-width="3">
+    <path d="M3240 420 l95 55 v110 l-95 55 l-95 -55 v-110 z"/>
+    <path d="M3430 545 l70 40 v82 l-70 41 l-70 -41 v-82 z"/>
+    <path d="M3930 330 l116 67 v134 l-116 67 l-116 -67 v-134 z"/>
+    <path d="M4115 1200 l74 43 v86 l-74 43 l-74 -43 v-86 z"/>
+  </g>
+
+  <!-- left-side empty contrast panel for hero text -->
+  <ellipse cx="650" cy="910" rx="1030" ry="820" fill="#061313" opacity="0.36" filter="url(#softBlur)"/>
+  <path d="M0 0 H2350 C1870 520 1725 1112 1970 1845 C1590 1700 1010 1770 0 2170 Z" fill="#061313" opacity="0.22"/>
+
+  <!-- light dots mainly away from text area -->
+  <g opacity="0.55">
+    <rect x="2850" y="260" width="1450" height="940" fill="url(#dots)"/>
+    <rect x="2450" y="1510" width="1700" height="600" fill="url(#dots)" opacity="0.55"/>
+  </g>
+
+  <!-- final vignette -->
+  <rect width="4497.75" height="2592" fill="#000000" opacity="0.10"/>
+</svg>

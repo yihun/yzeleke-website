@@ -1,0 +1,8 @@
+dev.R
+.Renviron
+.env
+.DS_Store
+__MACOSX/
+data/contact_messages.csv
+renv/library/
+renv/staging/
