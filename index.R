@@ -33,4 +33,6 @@ app$get("/services", services_get)
 app$post("/contact", contact_post)
 app$get("/download-resume", download_resume)
 
-app$start(port = 8000)
+# app$start(port = 8000)
+port <- as.integer(Sys.getenv("PORT", "8000"))
+app$start(port = port)
